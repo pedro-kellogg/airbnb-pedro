@@ -5,3 +5,4 @@
 -- +----------+
 
 
+SELECT COUNT (*) from listings where neighborhood = "Lincoln Park";

@@ -12,4 +12,4 @@
 -- | Private room in townhouse           | 3        |
 -- +-------------------------------------+----------+
 
-
+SELECT property_type, COUNT(*) from listings where neighborhood = "Hyde Park" GROUP BY property_type;
